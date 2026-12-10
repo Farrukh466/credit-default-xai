@@ -7,4 +7,5 @@ lime==0.2.0.1
 dill==0.4.1
 joblib==1.6.0
 matplotlib==3.10.0
-streamlit
+streamlit==1.68.0
+plotly==7.2.0
