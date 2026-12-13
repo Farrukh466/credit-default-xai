@@ -5,7 +5,7 @@ A machine learning web app that predicts whether a credit card customer will def
 **Live app:** https://credit-default-xai-fshgjpurmvs4kdfq4doepf.streamlit.app
 **Repository:** https://github.com/Farrukh466/credit-default-xai
 
-**Team:** Syed Anas Ali (36384), Farrukh Niaz (36388) – MS Artificial Intelligence, IBA Karachi
+**Team:** Syed Anus Ali (36384), Farrukh Niaz (36388) – MS Artificial Intelligence, IBA Karachi
 
 ## Repository contents
 
